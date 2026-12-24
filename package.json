@@ -27,7 +27,7 @@
   "devDependencies": {
     "create-serve": "^1.0.1",
     "esbuild": "^0.28.2",
-    "maplibre-gl": "^6.23.0",
+    "maplibre-gl": "^6.23.1",
     "prettier": "^3.10.3",
     "svgo": "^4.1.0"
   }
